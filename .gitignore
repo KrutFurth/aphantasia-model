@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Third-party data: downloaded by data/download_kay2022.py, not redistributed
+data/kay2022/
+
+# Large regenerated file (python run_all.py --recovery)
+results/synthetic_test_data.csv

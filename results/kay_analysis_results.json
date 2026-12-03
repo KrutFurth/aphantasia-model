@@ -1,0 +1,162 @@
+{
+ "group": {
+  "typ_imagery_SS1": {
+   "n": 42,
+   "mean": 0.213,
+   "sd": 0.18,
+   "t": 7.66,
+   "p": 0.0
+  },
+  "typ_imagery_SS4": {
+   "n": 42,
+   "mean": 0.13,
+   "sd": 0.167,
+   "t": 5.07,
+   "p": 1e-05
+  },
+  "aph_imagery_SS1": {
+   "n": 18,
+   "mean": -0.053,
+   "sd": 0.163,
+   "t": -1.39,
+   "p": 0.18239
+  },
+  "aph_imagery_SS4": {
+   "n": 18,
+   "mean": 0.008,
+   "sd": 0.112,
+   "t": 0.32,
+   "p": 0.75624
+  },
+  "typ_perception_SS1": {
+   "n": 42,
+   "mean": 0.578,
+   "sd": 0.296,
+   "t": 12.63,
+   "p": 0.0
+  },
+  "aph_perception_SS1": {
+   "n": 18,
+   "mean": 0.492,
+   "sd": 0.286,
+   "t": 7.3,
+   "p": 0.0
+  },
+  "typ_priming_minus50": {
+   "n": 42,
+   "mean": 12.584,
+   "sd": 10.488,
+   "t": 7.78,
+   "p": 0.0
+  },
+  "aph_priming_minus50": {
+   "n": 18,
+   "mean": 0.806,
+   "sd": 5.439,
+   "t": 0.63,
+   "p": 0.53804
+  }
+ },
+ "perception_typ_vs_aph": {
+  "t": 1.05,
+  "p": 0.3
+ },
+ "corr_typ": {
+  "priming_vs_pupilSS1": {
+   "r": 0.616,
+   "p": 0.0,
+   "rho": 0.592,
+   "p_rho": 0.0
+  },
+  "priming_vs_pupilSS4": {
+   "r": 0.361,
+   "p": 0.019,
+   "rho": 0.461,
+   "p_rho": 0.002
+  },
+  "pupilSS1_vs_pupilSS4": {
+   "r": 0.388,
+   "p": 0.011,
+   "rho": 0.294,
+   "p_rho": 0.059
+  },
+  "perception_vs_imagery_pupilSS1": {
+   "r": -0.083,
+   "p": 0.602,
+   "rho": -0.123,
+   "p_rho": 0.436
+  },
+  "perception_vs_priming": {
+   "r": 0.04,
+   "p": 0.8,
+   "rho": 0.016,
+   "p_rho": 0.92
+  }
+ },
+ "within_vividness_slope": {
+  "SS1": {
+   "n": 40,
+   "mean": 0.039,
+   "sd": 0.054,
+   "t": 4.61,
+   "p": 4e-05
+  },
+  "SS4": {
+   "n": 40,
+   "mean": 0.04,
+   "sd": 0.107,
+   "t": 2.34,
+   "p": 0.02458
+  },
+  "combined": {
+   "n": 80,
+   "mean": 0.039,
+   "sd": 0.084,
+   "t": 4.19,
+   "p": 7e-05
+  }
+ },
+ "pupil_by_vividness_bin_SS1": [
+  0.117,
+  0.19,
+  0.211,
+  0.219
+ ],
+ "pupil_by_vividness_bin_SS4": [
+  -0.027,
+  0.048,
+  0.212,
+  0.155
+ ],
+ "alignment_CV": {
+  "cv2": 0.371,
+  "cv": 0.609,
+  "cv2_q05": 0.177,
+  "cv2_q95": 0.595,
+  "cv_q95": 0.771,
+  "frac_boot_cv2_le_0": 0.0
+ },
+ "theta_sd_deg_implied": {
+  "mean_theta_20deg": {
+   "point": 95.9,
+   "upper90": 121.4
+  },
+  "mean_theta_30deg": {
+   "point": 60.4,
+   "upper90": 76.5
+  },
+  "mean_theta_45deg": {
+   "point": 34.9,
+   "upper90": 44.2
+  }
+ },
+ "aph_on_typical_line": {
+  "slope": 35.85,
+  "intercept": 54.95,
+  "mean_resid_aph": -2.23,
+  "t": -1.06,
+  "p": 0.297,
+  "typ_below_aph_mean_pupil": 2,
+  "typ_with_priming_le_aph_mean": 6
+ }
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "aphantasia-model: a computational test of competing mechanisms for aphantasia"
+authors:
+  - name: "KrutFurth"
+repository-code: "https://github.com/KrutFurth/aphantasia-model"
+license: MIT
+date-released: "2026-12-03"
+version: "0.1.0"

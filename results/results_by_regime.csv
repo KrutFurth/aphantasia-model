@@ -1,0 +1,6 @@
+regime,priming,pupil_dark_minus_bright,vividness_1to5,decode_within_imagery,decode_cross_perception,objects_recalled_of6,false_objects,spatial_error
+Typical,0.312,1.404,3.4,0.67,0.57,5.63,0.79,0.063
+H1 weak generation,0.06,0.124,1.59,0.13,0.16,3.92,0.15,0.064
+H2 access failure,0.315,1.359,1.0,0.7,0.63,5.62,0.86,0.066
+H3 low precision,0.088,0.203,1.0,0.71,0.57,3.73,0.14,0.068
+H5 format mismatch,0.0,0.02,1.49,0.66,0.15,3.69,0.12,0.065
